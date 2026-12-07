@@ -210,8 +210,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TroopAgent
   healthbarOffset: 2.28
   firePoint: {fileID: 6765627481184359946}
-  troop: {fileID: 11400000, guid: 929ee944d31890749b86edb73dd39250, type: 2}
+  troop: {fileID: 11400000, guid: 4fcdba2da4a72c047b78b6ed778d164c, type: 2}
   speedMultiplier: 1
+  turnSpeed: 360
+  cornerRadius: 0.8
+  acceleration: 8
+  followSmoothTime: 0.2
+  laneHalfWidth: 1.5
 --- !u!1001 &432692362668525357
 PrefabInstance:
   m_ObjectHideFlags: 0
